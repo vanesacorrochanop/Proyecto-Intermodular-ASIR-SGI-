@@ -1,0 +1,41 @@
+01. Descripción general del proyecto SGI
+1.1. Introducción
+
+El Sistema de Gestión Integrado (SGI) es un proyecto de desarrollo de una plataforma web interna destinada a centralizar la gestión y organización de una empresa dedicada a la fabricación de mezclas asfálticas.
+
+La finalidad es integrar los diferentes departamentos de la empresa en un único entorno digital, permitiendo compartir información, gestionar actividades y realizar un seguimiento de todos los procesos.
+
+1.2. Necesidad del sistema
+
+La actividad de una planta de asfalto implica una conexión constante entre diferentes departamentos.
+
+Los trabajos de producción, mantenimiento, laboratorio, calidad, materias primas, báscula y administración están relacionados entre sí.
+
+Por este motivo, considero necesario desarrollar un sistema que permita organizar toda esta información y evitar que los datos estén dispersos en diferentes documentos, archivos y dispositivos.
+
+1.3. Funcionamiento general
+
+La plataforma estará organizada mediante módulos independientes, pero conectados entre sí.
+
+Cada departamento podrá introducir y consultar información según sus permisos.
+
+Los datos registrados podrán relacionarse con otros procesos de la empresa, permitiendo mantener un seguimiento completo de las operaciones.
+
+1.4. Usuarios del sistema
+
+La plataforma estará destinada exclusivamente al personal autorizado de la empresa.
+
+Se contemplan diferentes perfiles:
+
+Administrador general.
+Dirección.
+Personal de oficina.
+Responsables de departamento.
+Trabajadores.
+1.5. Resultado esperado
+
+Con este proyecto quiero conseguir una plataforma que permita conocer y controlar toda la actividad de la empresa desde un único lugar.
+
+El sistema deberá facilitar la organización del trabajo, la comunicación entre departamentos, la gestión documental y la generación de informes.
+
+La finalidad es digitalizar progresivamente los procesos de la empresa y mejorar su coordinación interna.
