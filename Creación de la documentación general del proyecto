@@ -13,6 +13,8 @@ Los trabajos de producción, mantenimiento, laboratorio, calidad, materias prima
 
 Por este motivo, considero necesario desarrollar un sistema que permita organizar toda esta información y evitar que los datos estén dispersos en diferentes documentos, archivos y dispositivos.
 
+El proyecto estará orientado al uso interno de la empresa, facilitando el acceso a la información según las funciones y responsabilidades de cada trabajador.
+
 1.3. Funcionamiento general
 
 La plataforma estará organizada mediante módulos independientes, pero conectados entre sí.
